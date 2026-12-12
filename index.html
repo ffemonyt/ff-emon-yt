@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FF EMON YT Tournament</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#090d17;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ text-align:center;padding:22px;
+ background:#151c2b;border-bottom:2px solid #ff8b22;
+}
+header h1{color:#ff982b;margin:0;font-size:28px}
+header p{color:#aaa;margin-bottom:0}
+.hero{
+ text-align:center;padding:40px 15px;
+ background:linear-gradient(135deg,#29203a,#101a2c);
+}
+.hero h2{font-size:30px;color:#ff982b}
+.hero p{color:#ddd}
+.container{max-width:500px;margin:auto;padding:16px}
+.card{
+ background:#171e2e;border:1px solid #354158;
+ padding:20px;border-radius:15px;margin-bottom:18px;
+}
+.card h3{color:#ff982b;margin-top:0}
+.info{display:flex;justify-content:space-between;margin:15px 0}
+input{
+ width:100%;padding:14px;margin:8px 0 17px;
+ background:#0b1120;color:white;
+ border:1px solid #45516a;border-radius:8px;
+ font-size:16px;
+}
+label{color:#ddd}
+button{
+ width:100%;padding:15px;border:0;
+ border-radius:9px;background:#ff9025;
+ color:#111;font-weight:bold;font-size:17px;
+}
+.note{font-size:13px;color:#aaa;line-height:1.6}
+footer{text-align:center;color:#888;padding:25px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🔥 FF EMON YT 🔥</h1>
+<p>FREE FIRE TOURNAMENT</p>
+</header>
+
+<section class="hero">
+<h2>PLAY & WIN</h2>
+<p>Join The Battle • Become Champion</p>
+</section>
+
+<div class="container">
+
+<div class="card">
+<h3>🏆 UPCOMING MATCH</h3>
+<div class="info"><span>Match Type</span><b>Solo</b></div>
+<div class="info"><span>Entry Fee</span><b>৳30</b></div>
+<div class="info"><span>Prize Pool</span><b>৳300</b></div>
+<div class="info"><span>Status</span><b style="color:#36e58c">Coming Soon</b></div>
+</div>
+
+<div class="card">
+<h3>🎮 PLAYER REGISTRATION</h3>
+
+<form id="joinForm">
+<label>Player Name</label>
+<input id="player" placeholder="তোমার নাম" required>
+
+<label>Free Fire UID</label>
+<input id="uid" type="text" inputmode="numeric"
+placeholder="তোমার UID" required>
+
+<label>Mobile Number</label>
+<input id="phone" type="tel" inputmode="numeric"
+placeholder="01XXXXXXXXX" required>
+
+<button type="submit">JOIN NOW</button>
+</form>
+
+<p class="note" id="msg">
+এটি প্রাথমিক ডেমো। এখনো আসল রেজিস্ট্রেশন বা পেমেন্ট চালু হয়নি।
+</p>
+</div>
+
+</div>
+
+<footer>
+© 2026 FF EMON YT
+<br>All Rights Reserved
+</footer>
+
+<script>
+document.getElementById("joinForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ alert("এটি শুধু ডেমো। আসল রেজিস্ট্রেশন এখনো চালু হয়নি।");
+});
+</script>
+
+</body>
+</html>
