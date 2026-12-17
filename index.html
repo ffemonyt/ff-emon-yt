@@ -99,9 +99,24 @@ placeholder="01XXXXXXXXX" required>
 </footer>
 
 <script>
-document.getElementById("joinForm").addEventListener("submit",function(e){
+document.getElementById("joinForm").addEventListener("submit", function(e) {
  e.preventDefault();
- alert("এটি শুধু ডেমো। আসল রেজিস্ট্রেশন এখনো চালু হয়নি।");
+
+ const player = document.getElementById("player").value.trim();
+ const uid = document.getElementById("uid").value.trim();
+ const phone = document.getElementById("phone").value.trim();
+
+ const message =
+ "FF EMON YT Tournament Registration\n" +
+ "Player Name: " + player + "\n" +
+ "Free Fire UID: " + uid + "\n" +
+ "Mobile Number: " + phone;
+
+ const whatsappURL =
+ "https://wa.me/8801988794234?text=" +
+ encodeURIComponent(message);
+
+ window.open(whatsappURL, "_blank");
 });
 </script>
 
